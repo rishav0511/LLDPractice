@@ -23,6 +23,7 @@
         <module>Splitwise</module>
         <module>MusicPlayer</module>
         <module>ATM</module>
+        <module>InMemoryMessageBrokingService</module>
     </modules>
 
     <dependencies>

@@ -7,7 +7,7 @@ These problems test multi-threading, thread-safe data structures, and core CS fu
 1. **In-Memory Cache (LRU / LFU / TTL):** Implement O(1) `get`/`put` with custom eviction policies and thread-safe expiration.
 2. ~~**Rate Limiter:** Implement Token Bucket, Leaky Bucket, and Sliding Window algorithms in a multi-threaded environment.~~
 3. **Task Scheduler / Job Queue:** Design a custom thread pool to handle immediate, delayed, and recurring (CRON) jobs.
-4. **Message Queue (Pub/Sub):** Design a Kafka-like system handling topics, partitions, publishers, and consumer offsets.
+4. ~~**Message Queue (Pub/Sub):** Design a Kafka-like system handling topics, partitions, publishers, and consumer offsets.~~
 5. **In-Memory Key-Value Store with Transactions:** Implement `begin()`, `commit()`, and `rollback()` supporting nested transactions and isolation levels.
 6. **Database Connection Pool:** Manage a pool of active connections, handling timeouts, idle eviction, and thread-safe leasing.
 7. **Software Load Balancer:** Implement request routing using Round Robin, Least Connections, and Consistent Hashing strategies.
